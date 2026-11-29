@@ -19,7 +19,16 @@ TILink is an unofficial, open-source USB link cable compatible with the TI Silve
 - Compatible with SilverLink software such as [TI Connect™](https://education.ti.com/en/products/computer-software/ti-connect-sw), [TiLP](https://github.com/debrouxl/tilp_and_gfm) and WebTILP.
 - Editable [EasyEDA Pro](https://easyeda.com/page/download) project, fabrication files, and a 3D-printable enclosure.
 
-Device identification, screen capture, and file transfer have been tested with WebTILP on the TI-92 Plus, TI-89 Titanium, TI-84 Plus, and TI-83 Plus Silver Edition. Clock synchronization has also been tested on the TI-92 Plus and TI-89 Titanium. A complete OS upgrade on the TI-92 Plus was successfully performed using the official TI Connect™ software.
+**Tested with WebTILP**
+
+| Calculator | Identification | Screen capture | File transfer | Clock sync |
+|---|:-:|:-:|:-:|:-:|
+| TI-92 Plus | ✓ | ✓ | ✓ | ✓ |
+| TI-89 Titanium | ✓ | ✓ | ✓ | ✓ |
+| TI-84 Plus | ✓ | ✓ | ✓ | — |
+| TI-83 Plus Silver Edition | ✓ | ✓ | ✓ | — |
+
+A complete OS upgrade on the TI-92 Plus was also successfully performed using TI Connect™.
 
 ## Hardware
 
@@ -90,9 +99,9 @@ poetry run poe cpp-tidy
 
 [GPL-3.0](LICENSE)
 
-TILink is an independent project and is not affiliated with, sponsored by, or endorsed by Texas Instruments Incorporated. Texas Instruments, TI, TI-GRAPH LINK, SilverLink, TI Connect, TI-92 Plus, TI-89 Titanium, TI-84 Plus, and TI-83 Plus Silver Edition are trademarks or product names of Texas Instruments Incorporated. All other trademarks are the property of their respective owners.
+TILink is not affiliated with, sponsored by, or endorsed by Texas Instruments Incorporated. All trademarks are the property of their respective owners.
 
-This project was developed primarily through vibe coding and has undergone manual end-to-end testing on physical hardware. The hardware designs, software, and firmware are provided without warranty. By using any content or build artifact from this project, you acknowledge and accept the associated risks.
+This project was developed primarily through vibe coding and has undergone manual end-to-end testing on physical hardware. All hardware designs, software, and firmware are provided as is, without warranty.
 
 The included SDCC startup code retains its original [license and linking exception](firmware/third_party/sdcc_runtime/).
 

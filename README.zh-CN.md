@@ -19,7 +19,16 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 - 可配合 [TI Connect™](https://education.ti.com/en/products/computer-software/ti-connect-sw)、[TiLP](https://github.com/debrouxl/tilp_and_gfm) 和 WebTILP 等 SilverLink 兼容软件使用。
 - 提供可编辑的[嘉立创 EDA 专业版](https://lceda.cn/page/download)工程、制造文件及可 3D 打印的外壳。
 
-已在 TI-92 Plus、TI-89 Titanium、TI-84 Plus 和 TI-83 Plus Silver Edition 上通过 WebTILP 实测设备识别、截图及文件传输，并在 TI-92 Plus 和 TI-89 Titanium 上验证了时钟同步功能。此外，已使用官方 TI Connect™ 软件在 TI-92 Plus 上成功完成一次完整的系统升级。
+**WebTILP 实机测试**
+
+| 机型 | 设备识别 | 截图 | 文件传输 | 时钟同步 |
+|---|:-:|:-:|:-:|:-:|
+| TI-92 Plus | ✓ | ✓ | ✓ | ✓ |
+| TI-89 Titanium | ✓ | ✓ | ✓ | ✓ |
+| TI-84 Plus | ✓ | ✓ | ✓ | — |
+| TI-83 Plus Silver Edition | ✓ | ✓ | ✓ | — |
+
+此外，已使用官方 TI Connect™ 在 TI-92 Plus 上成功完成完整的系统升级。
 
 ## 硬件
 
@@ -89,9 +98,9 @@ poetry run poe cpp-tidy
 ## 许可证及免责声明
 [GPL-3.0](LICENSE)
 
-TILink 为独立项目，与德州仪器（Texas Instruments Incorporated）无隶属、赞助或背书关系。Texas Instruments、TI、TI-GRAPH LINK、SilverLink、TI Connect、TI-92 Plus、TI-89 Titanium、TI-84 Plus 及 TI-83 Plus Silver Edition 均为德州仪器的商标或产品名称。其他商标均归各自权利人所有。
+TILink 与德州仪器（Texas Instruments Incorporated）无隶属、赞助或背书关系。所有商标均归各自权利人所有。
 
-本项目主要采用 Vibe Coding 方式开发，并经过人工实物端到端测试。硬件设计、软件及固件均按现状提供，不附带任何保证。使用本项目内容或构建产物，即视为您已知悉并接受相关风险。
+本项目主要采用 Vibe Coding 方式开发，并经过人工实物端到端测试。硬件设计、软件及固件均按现状提供，不附带任何保证。
 
 随附的 SDCC 启动代码遵循其原有[许可证及链接例外条款](firmware/third_party/sdcc_runtime/)。
 
