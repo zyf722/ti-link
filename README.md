@@ -2,8 +2,8 @@
 
 [![Firmware CI](https://img.shields.io/github/actions/workflow/status/zyf722/ti-link/firmware.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/zyf722/ti-link/actions/workflows/firmware.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg?logo=gnu&logoColor=white)](LICENSE)
-![CH552G](https://img.shields.io/badge/MCU-CH552G-blue)
-![EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1765f6)
+[![CH552G](https://img.shields.io/badge/MCU-CH552G-blue)](https://www.wch-ic.com/products/productsCenter/mcuInterface?categoryId=1&tName=USB%20dedicated%20MCU)
+[![EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1765f6)](https://easyeda.com/page/download)
 ![Codex vibe coding](https://img.shields.io/badge/vibe_coded_with-Codex-412991?logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iMzg2IiBoZWlnaHQ9IjM4NiIgdmlld0JveD0iMTY1IDE2NSAzODYgMzg2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNTA4Ljc0OSAzMTcuMzk5QzUxNi43NzcgMjg3LjMxNCA1MDguOTkxIDI1My44ODQgNDg1LjM4OSAyMzAuMjgyQzQ2MS43ODggMjA2LjY4MSA0MjguMzYgMTk4Ljg5NSAzOTguMjczIDIwNi45MjNDMzc2LjIzMSAxODQuOTI4IDM0My4zOSAxNzQuOTU2IDMxMS4xNDggMTgzLjU5NkMyNzguOTA2IDE5Mi4yMzQgMjU1LjQ1IDIxNy4yOTIgMjQ3LjM2IDI0Ny4zNjFDMjE3LjI5MSAyNTUuNDUxIDE5Mi4yMzMgMjc4LjkxIDE4My41OTUgMzExLjE0OUMxNzQuOTU3IDM0My4zOTEgMTg0LjkyNyAzNzYuMjMyIDIwNi45MjQgMzk4LjI3NEMxOTguODk2IDQyOC4zNTkgMjA2LjY4MyA0NjEuNzg5IDIzMC4yODQgNDg1LjM5MUMyNTMuODg1IDUwOC45OTIgMjg3LjMxMyA1MTYuNzc5IDMxNy40MDEgNTA4Ljc1QzMzOS40NDIgNTMwLjc0NSAzNzIuMjg2IDU0MC43MTcgNDA0LjUyNSA1MzIuMDc5QzQzNi43NjcgNTIzLjQ0MSA0NjAuMjIzIDQ5OC4zODQgNDY4LjMxMyA0NjguMzE1QzQ5OC4zODMgNDYwLjIyNCA1MjMuNDQgNDM2Ljc2NiA1MzIuMDc4IDQwNC41MjZDNTQwLjcxNiAzNzIuMjg1IDUzMC43NDcgMzM5LjQ0MyA1MDguNzQ5IDMxNy40MDJWMzE3LjM5OVpNNDcwLjg5OSAyNDQuNzc2QzQ4Ni44OTIgMjYwLjc3IDQ5My40ODggMjgyLjYwMSA0OTAuNjg3IDMwMy40MTJMNDE1LjU3NyAyNjAuMDQ2QzQxMi40MTEgMjU4LjIxOCA0MDguNTA5IDI1OC4yMTggNDA1LjM0NSAyNjAuMDQ2TDMxNy40MDEgMzEwLjgyVjI3Ny41MjZDMzE3LjQwMSAyNzUuMTkxIDMxOC42NTIgMjczLjAwNSAzMjAuNjc2IDI3MS44MzdMMzg3LjY0NCAyMzMuMTc0QzQxNC4xNzggMjE4LjM1MyA0NDguMzQ2IDIyMi4yMjMgNDcwLjkwMSAyNDQuNzc2SDQ3MC44OTlaTTM1Ny44MzcgMzExLjE0NEwzOTguMjc1IDMzNC40OTFWMzgxLjE4NUwzNTcuODM3IDQwNC41MzJMMzE3LjM5OCAzODEuMTg1VjMzNC40OTFMMzU3LjgzNyAzMTEuMTQ0Wk0yNjQuNzc2IDI2OS42OTNDMjY1LjIwNyAyMzkuMzA1IDI4NS42NDQgMjExLjY0OSAzMTYuNDUzIDIwMy4zOTNDMzM4LjMgMTk3LjU0IDM2MC41MDUgMjAyLjc0NCAzNzcuMTI3IDIxNS41NzNMMzAyLjAxNCAyNTguOTM3QzI5OC44NDggMjYwLjc2NCAyOTYuODk4IDI2NC4xNDQgMjk2Ljg5OCAyNjcuNzk4VjM2OS4zNDZMMjY4LjA2NSAzNTIuNjk5QzI2Ni4wNDMgMzUxLjUzMSAyNjQuNzc2IDM0OS4zNTMgMjY0Ljc3NiAzNDcuMDE3VjI2OS42OTFWMjY5LjY5M1pNMjAzLjM5MSAzMTYuNDU0QzIwOS4yNDQgMjk0LjYwOCAyMjQuODU0IDI3Ny45NzggMjQ0LjI3NiAyNjkuOTk5VjM1Ni43M0MyNDQuMjc2IDM2MC4zODQgMjQ2LjIyNiAzNjMuNzYzIDI0OS4zOTIgMzY1LjU5MUwzMzcuMzM3IDQxNi4zNjVMMzA4LjUwMyA0MzMuMDEzQzMwNi40ODEgNDM0LjE4MSAzMDMuOTYxIDQzNC4xODggMzAxLjkzOSA0MzMuMDJMMjM0Ljk3MSAzOTQuMzU3QzIwOC44NjggMzc4Ljc4OSAxOTUuMTM4IDM0Ny4yNjEgMjAzLjM5MSAzMTYuNDU0Wk0yNDQuNzc1IDQ3MC45QzIyOC43ODEgNDU0LjkwNiAyMjIuMTg2IDQzMy4wNzUgMjI0Ljk4NiA0MTIuMjY0TDMwMC4wOTYgNDU1LjYzQzMwMy4yNjMgNDU3LjQ1NyAzMDcuMTY0IDQ1Ny40NTcgMzEwLjMyOCA0NTUuNjNMMzk4LjI3MyA0MDQuODU2VjQzOC4xNDlDMzk4LjI3MyA0NDAuNDg1IDM5Ny4wMjIgNDQyLjY3MSAzOTQuOTk3IDQ0My44MzlMMzI4LjAyOSA0ODIuNTAyQzMwMS40OTUgNDk3LjMyMiAyNjcuMzI3IDQ5My40NTIgMjQ0Ljc3MiA0NzAuOUgyNDQuNzc1Wk00NTAuODk3IDQ0NS45ODJDNDUwLjQ2NiA0NzYuMzcxIDQzMC4wMjkgNTA0LjAyNyAzOTkuMjIgNTEyLjI4M0MzNzcuMzczIDUxOC4xMzYgMzU1LjE2OCA1MTIuOTMyIDMzOC41NDcgNTAwLjEwMkw0MTMuNjU5IDQ1Ni43MzhDNDE2LjgyNiA0NTQuOTExIDQxOC43NzUgNDUxLjUzMiA0MTguNzc1IDQ0Ny44NzdWMzQ2LjMyOUw0NDcuNjA5IDM2Mi45NzdDNDQ5LjYzMSAzNjQuMTQ1IDQ1MC44OTcgMzY2LjMyMyA0NTAuODk3IDM2OC42NTlWNDQ1Ljk4NVY0NDUuOTgyWk01MTIuMjgyIDM5OS4yMjFDNTA2LjQyOSA0MjEuMDY4IDQ5MC44MTkgNDM3LjY5NyA0NzEuMzk3IDQ0NS42NzZWMzU4Ljk0NkM0NzEuMzk3IDM1NS4yOTIgNDY5LjQ0OCAzNTEuOTEyIDQ2Ni4yODEgMzUwLjA4NUwzNzguMzM2IDI5OS4zMTFMNDA3LjE3IDI4Mi42NjNDNDA5LjE5MiAyODEuNDk1IDQxMS43MTIgMjgxLjQ4NyA0MTMuNzM0IDI4Mi42NTVMNDgwLjcwMiAzMjEuMzE4QzUwNi44MDUgMzM2Ljg4NyA1MjAuNTM2IDM2OC40MTUgNTEyLjI4MiAzOTkuMjIxWiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==)
 
 **English** | [简体中文](README.zh-CN.md)
@@ -14,12 +14,12 @@ TILink is an unofficial, open-source USB link cable compatible with the TI Silve
 
 ## Features
 
-- WCH CH552G microcontroller with USB-powered firmware and a single status LED.
+- [WCH CH552G](https://www.wch-ic.com/products/productsCenter/mcuInterface?categoryId=1&tName=USB%20dedicated%20MCU) microcontroller with USB-powered firmware and a single status LED.
 - Mini-USB and 2.5 mm TRS female connectors, using USB VID:PID `0451:E001`.
 - Compatible with SilverLink software such as [TI Connect™](https://education.ti.com/en/products/computer-software/ti-connect-sw), [TiLP](https://github.com/debrouxl/tilp_and_gfm) and WebTILP.
-- Editable EasyEDA Pro project, fabrication files, and a 3D-printable enclosure.
+- Editable [EasyEDA Pro](https://easyeda.com/page/download) project, fabrication files, and a 3D-printable enclosure.
 
-Tested with WebTILP on the TI-92 Plus: device identification, clock synchronization, screen capture, and file transfer.
+Device identification, screen capture, and file transfer have been tested with WebTILP on the TI-92 Plus, TI-89 Titanium, TI-84 Plus, and TI-83 Plus Silver Edition. Clock synchronization has also been tested on the TI-92 Plus and TI-89 Titanium. A complete OS upgrade on the TI-92 Plus was successfully performed using the official TI Connect™ software.
 
 ## Hardware
 
@@ -57,7 +57,7 @@ Print both shells at 100% scale. Fit two M3 square nuts into the lower shell, pl
 ## Firmware and use
 
 1. Download [the firmware image](firmware/dist/TILink_CH552G.hex).
-2. Disconnect the calculator. Hold BOOT while plugging TILink into USB, then flash and verify the CH552 using WCHISPTool.
+2. Disconnect the calculator. Hold BOOT while plugging TILink into USB, then flash and verify the CH552 using [WCHISPTool](https://www.wch-ic.com/downloads/WCHISPTool_Setup_exe.html).
 3. Connect a calculator with a straight-through 2.5 mm TRS male-to-male cable. Connect TILink to the computer using a Mini-USB data cable.
 4. Use your preferred SilverLink-compatible application and its required USB driver. WebTILP on Windows requires WinUSB.
 
@@ -65,7 +65,7 @@ The LED blinks slowly while waiting, stays on when ready, blinks quickly during 
 
 ## Build and development
 
-The firmware is compiled using SDCC 4.2.0 (#13081). Install SDCC, Make, Python 3.11 or 3.12, and Poetry 2.
+The firmware is compiled using [SDCC 4.2.0](https://sdcc.sourceforge.net/) (#13081). Install SDCC, Make, Python 3.11 or 3.12, and Poetry 2.
 
 ```sh
 poetry install
@@ -90,7 +90,7 @@ poetry run poe cpp-tidy
 
 [GPL-3.0](LICENSE)
 
-TILink is an independent project and is not affiliated with, sponsored by, or endorsed by Texas Instruments Incorporated. Texas Instruments, TI, TI-GRAPH LINK, SilverLink, TI Connect, and TI-92 Plus are trademarks or product names of Texas Instruments Incorporated. All other trademarks are the property of their respective owners.
+TILink is an independent project and is not affiliated with, sponsored by, or endorsed by Texas Instruments Incorporated. Texas Instruments, TI, TI-GRAPH LINK, SilverLink, TI Connect, TI-92 Plus, TI-89 Titanium, TI-84 Plus, and TI-83 Plus Silver Edition are trademarks or product names of Texas Instruments Incorporated. All other trademarks are the property of their respective owners.
 
 This project was developed primarily through vibe coding and has undergone manual end-to-end testing on physical hardware. The hardware designs, software, and firmware are provided without warranty. By using any content or build artifact from this project, you acknowledge and accept the associated risks.
 

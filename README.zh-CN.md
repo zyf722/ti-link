@@ -2,8 +2,8 @@
 
 [![Firmware CI](https://img.shields.io/github/actions/workflow/status/zyf722/ti-link/firmware.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/zyf722/ti-link/actions/workflows/firmware.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg?logo=gnu&logoColor=white)](LICENSE)
-![CH552G](https://img.shields.io/badge/MCU-CH552G-blue)
-![EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1765f6)
+[![CH552G](https://img.shields.io/badge/MCU-CH552G-blue)](https://www.wch.cn/products/CH552.html)
+[![EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1765f6)](https://lceda.cn/page/download)
 ![Codex vibe coding](https://img.shields.io/badge/vibe_coded_with-Codex-412991?logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iMzg2IiBoZWlnaHQ9IjM4NiIgdmlld0JveD0iMTY1IDE2NSAzODYgMzg2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNTA4Ljc0OSAzMTcuMzk5QzUxNi43NzcgMjg3LjMxNCA1MDguOTkxIDI1My44ODQgNDg1LjM4OSAyMzAuMjgyQzQ2MS43ODggMjA2LjY4MSA0MjguMzYgMTk4Ljg5NSAzOTguMjczIDIwNi45MjNDMzc2LjIzMSAxODQuOTI4IDM0My4zOSAxNzQuOTU2IDMxMS4xNDggMTgzLjU5NkMyNzguOTA2IDE5Mi4yMzQgMjU1LjQ1IDIxNy4yOTIgMjQ3LjM2IDI0Ny4zNjFDMjE3LjI5MSAyNTUuNDUxIDE5Mi4yMzMgMjc4LjkxIDE4My41OTUgMzExLjE0OUMxNzQuOTU3IDM0My4zOTEgMTg0LjkyNyAzNzYuMjMyIDIwNi45MjQgMzk4LjI3NEMxOTguODk2IDQyOC4zNTkgMjA2LjY4MyA0NjEuNzg5IDIzMC4yODQgNDg1LjM5MUMyNTMuODg1IDUwOC45OTIgMjg3LjMxMyA1MTYuNzc5IDMxNy40MDEgNTA4Ljc1QzMzOS40NDIgNTMwLjc0NSAzNzIuMjg2IDU0MC43MTcgNDA0LjUyNSA1MzIuMDc5QzQzNi43NjcgNTIzLjQ0MSA0NjAuMjIzIDQ5OC4zODQgNDY4LjMxMyA0NjguMzE1QzQ5OC4zODMgNDYwLjIyNCA1MjMuNDQgNDM2Ljc2NiA1MzIuMDc4IDQwNC41MjZDNTQwLjcxNiAzNzIuMjg1IDUzMC43NDcgMzM5LjQ0MyA1MDguNzQ5IDMxNy40MDJWMzE3LjM5OVpNNDcwLjg5OSAyNDQuNzc2QzQ4Ni44OTIgMjYwLjc3IDQ5My40ODggMjgyLjYwMSA0OTAuNjg3IDMwMy40MTJMNDE1LjU3NyAyNjAuMDQ2QzQxMi40MTEgMjU4LjIxOCA0MDguNTA5IDI1OC4yMTggNDA1LjM0NSAyNjAuMDQ2TDMxNy40MDEgMzEwLjgyVjI3Ny41MjZDMzE3LjQwMSAyNzUuMTkxIDMxOC42NTIgMjczLjAwNSAzMjAuNjc2IDI3MS44MzdMMzg3LjY0NCAyMzMuMTc0QzQxNC4xNzggMjE4LjM1MyA0NDguMzQ2IDIyMi4yMjMgNDcwLjkwMSAyNDQuNzc2SDQ3MC44OTlaTTM1Ny44MzcgMzExLjE0NEwzOTguMjc1IDMzNC40OTFWMzgxLjE4NUwzNTcuODM3IDQwNC41MzJMMzE3LjM5OCAzODEuMTg1VjMzNC40OTFMMzU3LjgzNyAzMTEuMTQ0Wk0yNjQuNzc2IDI2OS42OTNDMjY1LjIwNyAyMzkuMzA1IDI4NS42NDQgMjExLjY0OSAzMTYuNDUzIDIwMy4zOTNDMzM4LjMgMTk3LjU0IDM2MC41MDUgMjAyLjc0NCAzNzcuMTI3IDIxNS41NzNMMzAyLjAxNCAyNTguOTM3QzI5OC44NDggMjYwLjc2NCAyOTYuODk4IDI2NC4xNDQgMjk2Ljg5OCAyNjcuNzk4VjM2OS4zNDZMMjY4LjA2NSAzNTIuNjk5QzI2Ni4wNDMgMzUxLjUzMSAyNjQuNzc2IDM0OS4zNTMgMjY0Ljc3NiAzNDcuMDE3VjI2OS42OTFWMjY5LjY5M1pNMjAzLjM5MSAzMTYuNDU0QzIwOS4yNDQgMjk0LjYwOCAyMjQuODU0IDI3Ny45NzggMjQ0LjI3NiAyNjkuOTk5VjM1Ni43M0MyNDQuMjc2IDM2MC4zODQgMjQ2LjIyNiAzNjMuNzYzIDI0OS4zOTIgMzY1LjU5MUwzMzcuMzM3IDQxNi4zNjVMMzA4LjUwMyA0MzMuMDEzQzMwNi40ODEgNDM0LjE4MSAzMDMuOTYxIDQzNC4xODggMzAxLjkzOSA0MzMuMDJMMjM0Ljk3MSAzOTQuMzU3QzIwOC44NjggMzc4Ljc4OSAxOTUuMTM4IDM0Ny4yNjEgMjAzLjM5MSAzMTYuNDU0Wk0yNDQuNzc1IDQ3MC45QzIyOC43ODEgNDU0LjkwNiAyMjIuMTg2IDQzMy4wNzUgMjI0Ljk4NiA0MTIuMjY0TDMwMC4wOTYgNDU1LjYzQzMwMy4yNjMgNDU3LjQ1NyAzMDcuMTY0IDQ1Ny40NTcgMzEwLjMyOCA0NTUuNjNMMzk4LjI3MyA0MDQuODU2VjQzOC4xNDlDMzk4LjI3MyA0NDAuNDg1IDM5Ny4wMjIgNDQyLjY3MSAzOTQuOTk3IDQ0My44MzlMMzI4LjAyOSA0ODIuNTAyQzMwMS40OTUgNDk3LjMyMiAyNjcuMzI3IDQ5My40NTIgMjQ0Ljc3MiA0NzAuOUgyNDQuNzc1Wk00NTAuODk3IDQ0NS45ODJDNDUwLjQ2NiA0NzYuMzcxIDQzMC4wMjkgNTA0LjAyNyAzOTkuMjIgNTEyLjI4M0MzNzcuMzczIDUxOC4xMzYgMzU1LjE2OCA1MTIuOTMyIDMzOC41NDcgNTAwLjEwMkw0MTMuNjU5IDQ1Ni43MzhDNDE2LjgyNiA0NTQuOTExIDQxOC43NzUgNDUxLjUzMiA0MTguNzc1IDQ0Ny44NzdWMzQ2LjMyOUw0NDcuNjA5IDM2Mi45NzdDNDQ5LjYzMSAzNjQuMTQ1IDQ1MC44OTcgMzY2LjMyMyA0NTAuODk3IDM2OC42NTlWNDQ1Ljk4NVY0NDUuOTgyWk01MTIuMjgyIDM5OS4yMjFDNTA2LjQyOSA0MjEuMDY4IDQ5MC44MTkgNDM3LjY5NyA0NzEuMzk3IDQ0NS42NzZWMzU4Ljk0NkM0NzEuMzk3IDM1NS4yOTIgNDY5LjQ0OCAzNTEuOTEyIDQ2Ni4yODEgMzUwLjA4NUwzNzguMzM2IDI5OS4zMTFMNDA3LjE3IDI4Mi42NjNDNDA5LjE5MiAyODEuNDk1IDQxMS43MTIgMjgxLjQ4NyA0MTMuNzM0IDI4Mi42NTVMNDgwLjcwMiAzMjEuMzE4QzUwNi44MDUgMzM2Ljg4NyA1MjAuNTM2IDM2OC40MTUgNTEyLjI4MiAzOTkuMjIxWiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==)
 
 [English](README.md) | **简体中文**
@@ -14,12 +14,12 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 
 ## 特性
 
-- 使用 WCH CH552G 主控，USB 供电，配备一颗状态指示灯。
+- 使用 [WCH CH552G](https://www.wch.cn/products/CH552.html) 主控，USB 供电，配备一颗状态指示灯。
 - Mini-USB 与 2.5 mm TRS 母口，USB VID/PID 为 `0451:E001`。
 - 可配合 [TI Connect™](https://education.ti.com/en/products/computer-software/ti-connect-sw)、[TiLP](https://github.com/debrouxl/tilp_and_gfm) 和 WebTILP 等 SilverLink 兼容软件使用。
-- 提供可编辑的嘉立创 EDA 专业版工程、制造文件及可 3D 打印的外壳。
+- 提供可编辑的[嘉立创 EDA 专业版](https://lceda.cn/page/download)工程、制造文件及可 3D 打印的外壳。
 
-已在 TI-92 Plus 上通过 WebTILP 实测设备识别、时钟同步、截图及文件传输。
+已在 TI-92 Plus、TI-89 Titanium、TI-84 Plus 和 TI-83 Plus Silver Edition 上通过 WebTILP 实测设备识别、截图及文件传输，并在 TI-92 Plus 和 TI-89 Titanium 上验证了时钟同步功能。此外，已使用官方 TI Connect™ 软件在 TI-92 Plus 上成功完成一次完整的系统升级。
 
 ## 硬件
 
@@ -57,7 +57,7 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 ## 固件与使用
 
 1. 下载[固件](firmware/dist/TILink_CH552G.hex)。
-2. 断开计算器，按住 BOOT 插入 USB，通过 WCHISPTool 烧录并校验 CH552。
+2. 断开计算器，按住 BOOT 插入 USB，通过 [WCHISPTool](https://www.wch.cn/downloads/WCHISPTool_Setup_exe.html) 烧录并校验 CH552。
 3. 使用三芯直通 2.5 mm TRS 公对公线连接计算器，再使用 Mini-USB 数据线连接电脑。
 4. 选择兼容 SilverLink 的软件，按其要求安装 USB 驱动。Windows 下的 WebTILP 需要 WinUSB。
 
@@ -65,7 +65,7 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 
 ## 编译与开发
 
-固件使用 SDCC 4.2.0（#13081）编译。请安装 SDCC、Make、Python 3.11 或 3.12 及 Poetry 2。
+固件使用 [SDCC 4.2.0](https://sdcc.sourceforge.net/)（#13081）编译。请安装 SDCC、Make、Python 3.11 或 3.12 及 Poetry 2。
 
 ```sh
 poetry install
@@ -89,7 +89,7 @@ poetry run poe cpp-tidy
 ## 许可证及免责声明
 [GPL-3.0](LICENSE)
 
-TILink 为独立项目，与德州仪器（Texas Instruments Incorporated）无隶属、赞助或背书关系。Texas Instruments、TI、TI-GRAPH LINK、SilverLink、TI Connect 及 TI-92 Plus 均为德州仪器的商标或产品名称。其他商标均归各自权利人所有。
+TILink 为独立项目，与德州仪器（Texas Instruments Incorporated）无隶属、赞助或背书关系。Texas Instruments、TI、TI-GRAPH LINK、SilverLink、TI Connect、TI-92 Plus、TI-89 Titanium、TI-84 Plus 及 TI-83 Plus Silver Edition 均为德州仪器的商标或产品名称。其他商标均归各自权利人所有。
 
 本项目主要采用 Vibe Coding 方式开发，并经过人工实物端到端测试。硬件设计、软件及固件均按现状提供，不附带任何保证。使用本项目内容或构建产物，即视为您已知悉并接受相关风险。
 
