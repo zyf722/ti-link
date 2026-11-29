@@ -91,15 +91,6 @@ TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-
 1. 使用 Mini-USB 数据线将 TILink 连接至电脑，此时保持 BOOT 按键松开。
 2. 使用三芯直通 2.5 mm TRS 公对公线连接计算器，然后开启计算器。
 3. 打开 TI Connect、TiLP 或 [WebTILP](https://web.tilp.info/)，选择 SilverLink USB 转换器。通信就绪时指示灯常亮，数据传输时闪烁。
-
-### Windows USB 驱动
-
-- **TI Connect：** 安装 TI Connect 随附的原版 SilverLink USB 驱动。
-- **TiLP：** 按 TiLP 的安装说明配置 USB 驱动。
-- **WebTILP：** 使用 Chrome、Edge 等支持 WebUSB 的浏览器。如需更换驱动，打开 [Zadig](https://zadig.akeo.ie/)，启用 Options → List All Devices，选择 `TI-GRAPH LINK USB`（`0451:E001`）并安装 WinUSB。重新连接 TILink，在浏览器中授予 USB 访问权限。
-
-从 WinUSB 切换回 TI Connect 时，请在设备管理器中恢复 [TI SilverLink USB 驱动](https://education.ti.com/en/customer-support/knowledge-base/ti-83-84-plus-family/troubleshooting-messages-unexpected-results/27430)。仅对正常工作模式下的转换器更换驱动。
-
 ## 编译与开发
 
 固件使用 [SDCC 4.2.0](https://sdcc.sourceforge.net/)（#13081）编译。请安装 SDCC、Make、Python 3.11 或 3.12 及 Poetry 2。

@@ -91,15 +91,6 @@ Print both shells at 100% scale. Fit two M3 square nuts into the lower shell, pl
 1. Connect TILink to the computer with a Mini-USB data cable, leaving BOOT released.
 2. Connect the calculator using a straight-through 2.5 mm TRS male-to-male cable, then turn on the calculator.
 3. Open TI Connect, TiLP or [WebTILP](https://web.tilp.info/) and select the SilverLink USB adapter. The LED stays on when the link is ready and blinks during data transfer.
-
-### USB drivers on Windows
-
-- **TI Connect:** Install the original TI SilverLink USB driver included with TI Connect.
-- **TiLP:** Follow the USB driver setup for your TiLP installation.
-- **WebTILP:** Use a WebUSB-capable browser such as Chrome or Edge. If required, open [Zadig](https://zadig.akeo.ie/), enable Options → List All Devices, select `TI-GRAPH LINK USB` (`0451:E001`), and install WinUSB. Reconnect TILink and grant USB access in the browser.
-
-When switching from WinUSB to TI Connect, restore the [TI SilverLink USB driver](https://education.ti.com/en/customer-support/knowledge-base/ti-83-84-plus-family/troubleshooting-messages-unexpected-results/27430) in Device Manager. Change drivers only for the adapter in normal mode.
-
 ## Build and development
 
 The firmware is compiled using [SDCC 4.2.0](https://sdcc.sourceforge.net/) (#13081). Install SDCC, Make, Python 3.11 or 3.12, and Poetry 2.
