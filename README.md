@@ -78,10 +78,27 @@ Print both shells at 100% scale. Fit two M3 square nuts into the lower shell, pl
 
 ## Firmware and use
 
-1. Download [the firmware image](firmware/dist/TILink_CH552G.hex).
-2. Disconnect the calculator. Hold BOOT while plugging TILink into USB, then flash and verify the CH552 using [WCHISPTool](https://www.wch-ic.com/downloads/WCHISPTool_Setup_exe.html).
-3. Connect a calculator with a straight-through 2.5 mm TRS male-to-male cable. Connect TILink to the computer using a Mini-USB data cable.
-4. Use your preferred SilverLink-compatible application and its required USB driver. WebTILP on Windows requires WinUSB.
+### Flashing or updating the firmware
+
+1. Download [the firmware image](firmware/dist/TILink_CH552G.hex) and install [WCHISPTool](https://www.wch-ic.com/downloads/WCHISPTool_Setup_exe.html).
+2. Disconnect both cables from TILink. Hold the BOOT button, plug the Mini-USB data cable into the adapter and computer, then release BOOT after about two seconds. The CH552 enters USB ISP mode (`4348:55E0`).
+3. Open WCHISPTool. Select the CH55x family, CH552, and USB download mode. Select P3.6 as the download configuration pin and enable the RST pin. Leave optional flash clearing and code protection disabled.
+4. Search for the device and load `TILink_CH552G.hex` as the application program. Click Download and check that programming and verification succeed.
+5. Unplug the USB cable, then reconnect it with BOOT released. TILink starts its application firmware and enumerates as `TI-GRAPH LINK USB` (`0451:E001`).
+
+### Normal use
+
+1. Connect TILink to the computer with a Mini-USB data cable, leaving BOOT released.
+2. Connect the calculator using a straight-through 2.5 mm TRS male-to-male cable, then turn on the calculator.
+3. Open TI Connect, TiLP or [WebTILP](https://web.tilp.info/) and select the SilverLink USB adapter. The LED stays on when the link is ready and blinks during data transfer.
+
+### USB drivers on Windows
+
+- **TI Connect:** Install the original TI SilverLink USB driver included with TI Connect.
+- **TiLP:** Follow the USB driver setup for your TiLP installation.
+- **WebTILP:** Use a WebUSB-capable browser such as Chrome or Edge. If required, open [Zadig](https://zadig.akeo.ie/), enable Options → List All Devices, select `TI-GRAPH LINK USB` (`0451:E001`), and install WinUSB. Reconnect TILink and grant USB access in the browser.
+
+When switching from WinUSB to TI Connect, restore the [TI SilverLink USB driver](https://education.ti.com/en/customer-support/knowledge-base/ti-83-84-plus-family/troubleshooting-messages-unexpected-results/27430) in Device Manager. Change drivers only for the adapter in normal mode.
 
 ## Build and development
 

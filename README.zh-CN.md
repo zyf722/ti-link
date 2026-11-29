@@ -78,10 +78,27 @@ TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-
 
 ## 固件与使用
 
-1. 下载[固件](firmware/dist/TILink_CH552G.hex)。
-2. 断开计算器，按住 BOOT 插入 USB，通过 [WCHISPTool](https://www.wch.cn/downloads/WCHISPTool_Setup_exe.html) 烧录并校验 CH552。
-3. 使用三芯直通 2.5 mm TRS 公对公线连接计算器，再使用 Mini-USB 数据线连接电脑。
-4. 选择兼容 SilverLink 的软件，按其要求安装 USB 驱动。Windows 下的 WebTILP 需要 WinUSB。
+### 烧录或更新固件
+
+1. 下载[固件](firmware/dist/TILink_CH552G.hex)，安装 [WCHISPTool](https://www.wch.cn/downloads/WCHISPTool_Setup_exe.html)。
+2. 拔下 TILink 两端的线缆。按住 BOOT 按键，通过 Mini-USB 数据线将转换器连接至电脑，约两秒后松开 BOOT。CH552 进入 USB ISP 烧录模式（`4348:55E0`）。
+3. 打开 WCHISPTool，选择 CH55x 系列、CH552 型号及 USB 下载方式。下载配置脚选 P3.6，勾选使能 RST。保持额外 Flash 清除和代码保护选项关闭。
+4. 搜索设备，将 `TILink_CH552G.hex` 载入目标程序文件，点击下载，确认编程和校验均成功。
+5. 拔下 USB 数据线，松开 BOOT 按键后重新连接。TILink 启动应用固件，识别为 `TI-GRAPH LINK USB`（`0451:E001`）。
+
+### 正常使用
+
+1. 使用 Mini-USB 数据线将 TILink 连接至电脑，此时保持 BOOT 按键松开。
+2. 使用三芯直通 2.5 mm TRS 公对公线连接计算器，然后开启计算器。
+3. 打开 TI Connect、TiLP 或 [WebTILP](https://web.tilp.info/)，选择 SilverLink USB 转换器。通信就绪时指示灯常亮，数据传输时闪烁。
+
+### Windows USB 驱动
+
+- **TI Connect：** 安装 TI Connect 随附的原版 SilverLink USB 驱动。
+- **TiLP：** 按 TiLP 的安装说明配置 USB 驱动。
+- **WebTILP：** 使用 Chrome、Edge 等支持 WebUSB 的浏览器。如需更换驱动，打开 [Zadig](https://zadig.akeo.ie/)，启用 Options → List All Devices，选择 `TI-GRAPH LINK USB`（`0451:E001`）并安装 WinUSB。重新连接 TILink，在浏览器中授予 USB 访问权限。
+
+从 WinUSB 切换回 TI Connect 时，请在设备管理器中恢复 [TI SilverLink USB 驱动](https://education.ti.com/en/customer-support/knowledge-base/ti-83-84-plus-family/troubleshooting-messages-unexpected-results/27430)。仅对正常工作模式下的转换器更换驱动。
 
 ## 编译与开发
 
