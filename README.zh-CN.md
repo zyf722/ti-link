@@ -8,7 +8,7 @@
 
 [English](README.md) | **简体中文**
 
-TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接线，用于将配备传统 2.5 mm Link 接口的计算器连接到电脑。
+TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-GRAPH LINK USB），用于将配备传统 2.5 mm Link 接口的计算器连接到电脑。
 
 ![TILink](assets/preview.jpg)
 
@@ -21,12 +21,14 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 
 **状态指示灯**
 
-| 指示灯 | 状态 |
-|---|---|
-| 慢闪 | 等待连接 |
-| 常亮 | 就绪 |
-| 快闪 | 数据传输 |
-| 熄灭 | 休眠 |
+| 指示灯 | 标称时序 | 状态 |
+|---|---|---|
+| 慢闪 | 亮 200 ms，灭 1800 ms | 等待计算器连接或通信恢复中 |
+| 常亮 | — | 通信就绪，近期无数据传输 |
+| 快闪 | 亮 125 ms，灭 125 ms | 双向数据传输 |
+| 熄灭 | — | USB 尚未配置或处于挂起状态 |
+
+最后一个通信字节成功传输后，传输指示约持续 500 ms。
 
 **WebTILP 实机测试**
 
@@ -107,7 +109,7 @@ poetry run poe cpp-tidy
 
 TILink 与德州仪器（Texas Instruments Incorporated）无隶属、赞助或背书关系。所有商标均归各自权利人所有。
 
-本项目主要采用 Vibe Coding 方式开发，并经过人工实物端到端测试。硬件设计、软件及固件均按现状提供，不附带任何保证。
+本项目主要采用 Vibe Coding 方式开发，并经过人工实物端到端测试。硬件及固件可能未经全面人工审查，仍可能存在兼容性、稳定性或其他问题。使用本项目内容或构建产物，即视为您已知悉并接受相关风险。
 
 随附的 SDCC 启动代码遵循其原有[许可证及链接例外条款](firmware/third_party/sdcc_runtime/)。
 

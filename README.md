@@ -8,7 +8,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-TILink is an unofficial, open-source USB link cable compatible with the TI SilverLink (TI-GRAPH LINK USB). It connects calculators with the legacy 2.5 mm link port to a computer.
+TILink is an unofficial, open-source USB link adapter compatible with the TI SilverLink (TI-GRAPH LINK USB). It connects calculators with a legacy 2.5 mm link port to a computer.
 
 ![TILink](assets/preview.jpg)
 
@@ -21,12 +21,14 @@ TILink is an unofficial, open-source USB link cable compatible with the TI Silve
 
 **Status LED**
 
-| LED | Status |
-|---|---|
-| Slow blinking | Waiting for connection |
-| Steady on | Ready |
-| Fast blinking | Transferring data |
-| Off | Suspended |
+| LED | Nominal timing | Status |
+|---|---|---|
+| Slow blinking | 200 ms on, 1,800 ms off | Waiting for a calculator or recovering the link |
+| Steady on | — | Link ready, no recent data transfer |
+| Fast blinking | 125 ms on, 125 ms off | Data transfer in either direction |
+| Off | — | USB not yet configured or suspended |
+
+Transfer activity is indicated for approximately 500 ms after the last successfully transferred link byte.
 
 **Tested with WebTILP**
 
@@ -108,7 +110,7 @@ poetry run poe cpp-tidy
 
 TILink is not affiliated with, sponsored by, or endorsed by Texas Instruments Incorporated. All trademarks are the property of their respective owners.
 
-This project was developed primarily through vibe coding and has undergone manual end-to-end testing on physical hardware. All hardware designs, software, and firmware are provided as is, without warranty.
+This project was developed primarily through vibe coding and has undergone manual end-to-end testing on physical hardware. However, the hardware and firmware may not have received a comprehensive human review and may still contain compatibility, stability, or other issues. By using any content or build artifact from this project, you acknowledge and accept the associated risks.
 
 The included SDCC startup code retains its original [license and linking exception](firmware/third_party/sdcc_runtime/).
 
