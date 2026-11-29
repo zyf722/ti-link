@@ -1,0 +1,43 @@
+name: Firmware
+on:
+  push:
+    paths:
+      - 'firmware/**'
+      - '.github/workflows/firmware.yml'
+  pull_request:
+    paths:
+      - 'firmware/**'
+      - '.github/workflows/firmware.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    container: debian:12-slim
+    steps:
+      - name: Install pinned compiler and tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git make python3 sdcc=4.2.0+dfsg-1 sdcc-libraries=4.2.0+dfsg-1
+      - uses: actions/checkout@v4
+      - name: Build from C source
+        working-directory: firmware
+        run: make build
+      - name: Verify firmware image
+        working-directory: firmware
+        run: |
+          cmp build/TILink_CH552G.hex dist/TILink_CH552G.hex
+          sha256sum build/TILink_CH552G.hex
+      - name: Execute instruction-level regression suite
+        working-directory: firmware
+        run: make test-existing
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: TILink-CH552G
+          path: |
+            firmware/build/TILink_CH552G.hex
+            firmware/build/*summary.json
+          retention-days: 1
+          if-no-files-found: error

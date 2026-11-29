@@ -1,0 +1,92 @@
+# C: https://github.com/github/gitignore/blob/main/C.gitignore
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# debug information files
+*.dwo
+
+# Python and platform files: relevant patterns from github/gitignore
+__pycache__/
+*.py[codz]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+[Dd]esktop.ini
+*~
+
+# SDCC and EasyEDA working files
+/firmware/build/
+/firmware/toolchain/
+*.rel
+*.rst
+*.lst
+*.sym
+*.lk
+*.ihx
+*.mem
+*.bak
+*.tmp
+/_github_export*/
+
+# Ready-to-flash current image
+!/firmware/dist/TILink_CH552G.hex
+
+# Static analysis caches
+.ruff_cache/
+.mypy_cache/
