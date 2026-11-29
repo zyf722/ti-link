@@ -16,8 +16,17 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 
 - 使用 [WCH CH552G](https://www.wch.cn/products/CH552.html) 主控，USB 供电，配备一颗状态指示灯。
 - Mini-USB 与 2.5 mm TRS 母口，USB VID/PID 为 `0451:E001`。
-- 可配合 [TI Connect™](https://education.ti.com/en/products/computer-software/ti-connect-sw)、[TiLP](https://github.com/debrouxl/tilp_and_gfm) 和 WebTILP 等 SilverLink 兼容软件使用。
+- 可配合 [TI Connect](https://education.ti.com/en/products/computer-software/ti-connect-sw)、[TiLP](https://github.com/debrouxl/tilp_and_gfm) 和 [WebTILP](https://web.tilp.info/) 等 SilverLink 兼容软件使用。
 - 提供可编辑的[嘉立创 EDA 专业版](https://lceda.cn/page/download)工程、制造文件及可 3D 打印的外壳。
+
+**状态指示灯**
+
+| 指示灯 | 状态 |
+|---|---|
+| 慢闪 | 等待连接 |
+| 常亮 | 就绪 |
+| 快闪 | 数据传输 |
+| 熄灭 | 休眠 |
 
 **WebTILP 实机测试**
 
@@ -28,7 +37,7 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 | TI-84 Plus | ✓ | ✓ | ✓ | — |
 | TI-83 Plus Silver Edition | ✓ | ✓ | ✓ | — |
 
-此外，已使用官方 TI Connect™ 在 TI-92 Plus 上成功完成完整的系统升级。
+此外，已使用官方 TI Connect 在 TI-92 Plus 上成功完成完整的系统升级。
 
 ## 硬件
 
@@ -70,8 +79,6 @@ TILink 是一款非官方开源 TI SilverLink（TI-GRAPH LINK USB）兼容连接
 3. 使用三芯直通 2.5 mm TRS 公对公线连接计算器，再使用 Mini-USB 数据线连接电脑。
 4. 选择兼容 SilverLink 的软件，按其要求安装 USB 驱动。Windows 下的 WebTILP 需要 WinUSB。
 
-等待连接时指示灯慢闪，就绪时常亮，传输时快闪，休眠时熄灭。
-
 ## 编译与开发
 
 固件使用 [SDCC 4.2.0](https://sdcc.sourceforge.net/)（#13081）编译。请安装 SDCC、Make、Python 3.11 或 3.12 及 Poetry 2。
@@ -83,7 +90,7 @@ cmp firmware/build/TILink_CH552G.hex firmware/dist/TILink_CH552G.hex
 poetry run make -C firmware test-existing
 ```
 
-`firmware/build/` 存放临时构建产物、符号表及测试摘要，`firmware/dist/` 存放已提交的可直接烧录固件。测试在模拟 CH552、USB 和 TI 双线通信的环境中执行实际编译生成的 8051 机器码。
+[构建脚本](firmware/tools/build.py)及测试将构建产物、符号表和测试摘要存放于 `firmware/build/`。[`firmware/dist/`](firmware/dist/) 存放可直接烧录的固件。[测试套件](firmware/tests/)在模拟 CH552、USB 和 TI 双线通信的环境中执行实际编译生成的 8051 机器码。
 
 代码检查：
 

@@ -16,8 +16,17 @@ TILink is an unofficial, open-source USB link cable compatible with the TI Silve
 
 - [WCH CH552G](https://www.wch-ic.com/products/productsCenter/mcuInterface?categoryId=1&tName=USB%20dedicated%20MCU) microcontroller with USB-powered firmware and a single status LED.
 - Mini-USB and 2.5 mm TRS female connectors, using USB VID:PID `0451:E001`.
-- Compatible with SilverLink software such as [TI Connect™](https://education.ti.com/en/products/computer-software/ti-connect-sw), [TiLP](https://github.com/debrouxl/tilp_and_gfm) and WebTILP.
+- Compatible with SilverLink software such as [TI Connect](https://education.ti.com/en/products/computer-software/ti-connect-sw), [TiLP](https://github.com/debrouxl/tilp_and_gfm) and [WebTILP](https://web.tilp.info/).
 - Editable [EasyEDA Pro](https://easyeda.com/page/download) project, fabrication files, and a 3D-printable enclosure.
+
+**Status LED**
+
+| LED | Status |
+|---|---|
+| Slow blinking | Waiting for connection |
+| Steady on | Ready |
+| Fast blinking | Transferring data |
+| Off | Suspended |
 
 **Tested with WebTILP**
 
@@ -28,7 +37,7 @@ TILink is an unofficial, open-source USB link cable compatible with the TI Silve
 | TI-84 Plus | ✓ | ✓ | ✓ | — |
 | TI-83 Plus Silver Edition | ✓ | ✓ | ✓ | — |
 
-A complete OS upgrade on the TI-92 Plus was also successfully performed using TI Connect™.
+A complete OS upgrade on the TI-92 Plus was also successfully performed using TI Connect.
 
 ## Hardware
 
@@ -70,8 +79,6 @@ Print both shells at 100% scale. Fit two M3 square nuts into the lower shell, pl
 3. Connect a calculator with a straight-through 2.5 mm TRS male-to-male cable. Connect TILink to the computer using a Mini-USB data cable.
 4. Use your preferred SilverLink-compatible application and its required USB driver. WebTILP on Windows requires WinUSB.
 
-The LED blinks slowly while waiting, stays on when ready, blinks quickly during transfer and turns off when suspended.
-
 ## Build and development
 
 The firmware is compiled using [SDCC 4.2.0](https://sdcc.sourceforge.net/) (#13081). Install SDCC, Make, Python 3.11 or 3.12, and Poetry 2.
@@ -83,7 +90,7 @@ cmp firmware/build/TILink_CH552G.hex firmware/dist/TILink_CH552G.hex
 poetry run make -C firmware test-existing
 ```
 
-`firmware/build/` contains generated binaries, maps and test summaries. `firmware/dist/` contains the checked-in, ready-to-flash image. The tests execute the compiled 8051 machine code in the modeled CH552 and USB/TI link environment.
+The [build script](firmware/tools/build.py) and tests generate binaries, maps and summaries in `firmware/build/`. [`firmware/dist/`](firmware/dist/) contains the ready-to-flash firmware. The [test suite](firmware/tests/) executes the compiled 8051 machine code in the modeled CH552 and USB/TI link environment.
 
 Code checks:
 
