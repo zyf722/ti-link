@@ -3,37 +3,62 @@ on:
   push:
     paths:
       - 'firmware/**'
+      - 'pyproject.toml'
+      - 'poetry.lock'
+      - '.clang-format'
+      - '.clang-tidy'
       - '.github/workflows/firmware.yml'
   pull_request:
     paths:
       - 'firmware/**'
+      - 'pyproject.toml'
+      - 'poetry.lock'
+      - '.clang-format'
+      - '.clang-tidy'
       - '.github/workflows/firmware.yml'
   workflow_dispatch:
+    inputs:
+      upload-artifacts:
+        description: Upload firmware and test summaries
+        type: boolean
+        default: true
 permissions:
   contents: read
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
-    container: debian:12-slim
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12', '3.14']
+    container: python:${{ matrix.python-version }}-slim-bookworm
     steps:
       - name: Install pinned compiler and tools
         run: |
           apt-get update
-          apt-get install -y --no-install-recommends ca-certificates git make python3 sdcc=4.2.0+dfsg-1 sdcc-libraries=4.2.0+dfsg-1
+          apt-get install -y --no-install-recommends ca-certificates git make sdcc=4.2.0+dfsg-1 sdcc-libraries=4.2.0+dfsg-1
+          python -m pip install --disable-pip-version-check poetry==2.5.2
       - uses: actions/checkout@v4
+      - name: Install development dependencies
+        run: |
+          python --version
+          poetry check --lock
+          poetry install --no-interaction
+      - name: Check source
+        run: |
+          poetry run poe static-check
+          poetry run poe cpp-check
       - name: Build from C source
-        working-directory: firmware
-        run: make build
+        run: poetry run make -C firmware build
       - name: Verify firmware image
         working-directory: firmware
         run: |
           cmp build/TILink_CH552G.hex dist/TILink_CH552G.hex
           sha256sum build/TILink_CH552G.hex
       - name: Execute instruction-level regression suite
-        working-directory: firmware
-        run: make test-existing
+        run: poetry run make -C firmware test-existing
       - uses: actions/upload-artifact@v4
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && inputs.upload-artifacts && matrix.python-version == '3.14'
         with:
           name: TILink-CH552G
           path: |

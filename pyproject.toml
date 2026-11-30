@@ -2,7 +2,7 @@
 name = "tilink"
 version = "0.1.0"
 description = "TILink firmware build and simulation tools"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.12"
 dependencies = []
 
 [dependency-groups]
@@ -50,7 +50,7 @@ ignore = ["B008", "E501", "UP045", "UP046", "SIM117", "RET504", "RUF001", "RUF00
 ban-relative-imports = "all"
 
 [tool.mypy]
-python_version = "3.11"
+python_version = "3.12"
 strict = true
 exclude = "^firmware/third_party/"
 ignore_missing_imports = true

@@ -93,7 +93,7 @@ Print both shells at 100% scale. Fit two M3 square nuts into the lower shell, pl
 3. Open TI Connect, TiLP or [WebTILP](https://web.tilp.info/) and select the SilverLink USB adapter. The LED stays on when the link is ready and blinks during data transfer.
 ## Build and development
 
-The firmware is compiled using [SDCC 4.2.0](https://sdcc.sourceforge.net/) (#13081). Install SDCC, Make, Python 3.11 or 3.12, and Poetry 2.
+The firmware is compiled using [SDCC 4.2.0](https://sdcc.sourceforge.net/) (#13081). Install SDCC, Make, Python 3.12 or later, and Poetry 2.
 
 ```sh
 poetry install

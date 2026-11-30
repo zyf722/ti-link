@@ -93,7 +93,7 @@ TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-
 3. 打开 TI Connect、TiLP 或 [WebTILP](https://web.tilp.info/)，选择 SilverLink USB 转换器。通信就绪时指示灯常亮，数据传输时闪烁。
 ## 编译与开发
 
-固件使用 [SDCC 4.2.0](https://sdcc.sourceforge.net/)（#13081）编译。请安装 SDCC、Make、Python 3.11 或 3.12 及 Poetry 2。
+固件使用 [SDCC 4.2.0](https://sdcc.sourceforge.net/)（#13081）编译。请安装 SDCC、Make、Python 3.12 或更高版本 及 Poetry 2。
 
 ```sh
 poetry install
