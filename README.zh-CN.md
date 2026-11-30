@@ -15,7 +15,7 @@ TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-
 ## 特性
 
 - 使用 [WCH CH552G](https://www.wch.cn/products/CH552.html) 主控，USB 供电，配备一颗状态指示灯。
-- 低成本硬件，单板[元器件](hardware/manufacturing/bom.xlsx)成本约 10 元人民币，无需外置 EEPROM、晶振及 USB 转串口芯片。
+- 低成本硬件，单板[元器件](hardware/manufacturing/bom.xlsx)成本约 15 元人民币，无需外置 EEPROM、晶振及 USB 转串口芯片。
 - Mini-USB 与 2.5 mm TRS 母口，USB VID/PID 为 `0451:E001`。
 - 原生 SilverLink USB 协议，兼容 [TI Connect](https://education.ti.com/en/products/computer-software/ti-connect-sw)、[TiLP](https://github.com/debrouxl/tilp_and_gfm) 和 [WebTILP](https://web.tilp.info/) 等软件。
 - 开源 C 语言固件，配备指令级模拟回归测试。

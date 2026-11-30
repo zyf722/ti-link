@@ -15,7 +15,7 @@ TILink is an unofficial, open-source USB link adapter compatible with the TI Sil
 ## Features
 
 - [WCH CH552G](https://www.wch-ic.com/products/productsCenter/mcuInterface?categoryId=1&tName=USB%20dedicated%20MCU) microcontroller with USB-powered firmware and a single status LED.
-- Low-cost hardware, with about US$1–2 in [components](hardware/manufacturing/bom.xlsx) per board and no external EEPROM, crystal, or USB-to-UART bridge.
+- Low-cost hardware, with about US$2 in [components](hardware/manufacturing/bom.xlsx) per board and no external EEPROM, crystal, or USB-to-UART bridge.
 - Mini-USB and 2.5 mm TRS female connectors, using USB VID:PID `0451:E001`.
 - Native SilverLink USB protocol, compatible with [TI Connect](https://education.ti.com/en/products/computer-software/ti-connect-sw), [TiLP](https://github.com/debrouxl/tilp_and_gfm) and [WebTILP](https://web.tilp.info/).
 - Open-source C firmware with instruction-level simulation and regression tests.
