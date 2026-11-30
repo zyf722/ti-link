@@ -10,7 +10,7 @@
 
 TILink is an unofficial, open-source USB link adapter compatible with the TI SilverLink (TI-GRAPH LINK USB). It connects calculators with a legacy 2.5 mm link port to a computer.
 
-![TILink](assets/preview.jpg)
+![TILink](https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/preview.jpg)
 
 ## Features
 
@@ -55,7 +55,7 @@ Install [Git LFS](https://git-lfs.com/) before cloning the repository, or run `g
 
 ### Schematic
 
-[![Schematic](assets/schematic.png)](hardware/schematic.pdf)
+[![Schematic](https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/schematic.png)](hardware/schematic.pdf)
 
 ### PCB layout
 
@@ -65,14 +65,14 @@ Install [Git LFS](https://git-lfs.com/) before cloning the repository, or run `g
     <th width="50%">Bottom</th>
   </tr>
   <tr>
-    <td><img src="assets/pcb-top.png" alt="PCB top layers" width="100%"></td>
-    <td><img src="assets/pcb-bottom.png" alt="PCB bottom layers" width="100%"></td>
+    <td><img src="https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/pcb-top.png" alt="PCB top layers" width="100%"></td>
+    <td><img src="https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/pcb-bottom.png" alt="PCB bottom layers" width="100%"></td>
   </tr>
 </table>
 
 ### Assembly
 
-<img src="assets/exploded.jpg" alt="Exploded assembly" width="420">
+<img src="https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/exploded.jpg" alt="Exploded assembly" width="420">
 
 Print both shells at 100% scale. Fit two M3 square nuts into the lower shell, place the PCB inside, and secure the upper shell with two M3×18 screws.
 

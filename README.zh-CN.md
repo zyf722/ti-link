@@ -10,7 +10,7 @@
 
 TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-GRAPH LINK USB），用于将配备传统 2.5 mm Link 接口的计算器连接到电脑。
 
-![TILink](assets/preview.jpg)
+![TILink](https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/preview.jpg)
 
 ## 特性
 
@@ -55,7 +55,7 @@ TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-
 
 ### 原理图
 
-[![原理图](assets/schematic.png)](hardware/schematic.pdf)
+[![原理图](https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/schematic.png)](hardware/schematic.pdf)
 
 ### PCB 布局
 
@@ -65,14 +65,14 @@ TILink 是一款非官方开源 USB 通信转换器，兼容 TI SilverLink（TI-
     <th width="50%">背面</th>
   </tr>
   <tr>
-    <td><img src="assets/pcb-top.png" alt="PCB 正面布局" width="100%"></td>
-    <td><img src="assets/pcb-bottom.png" alt="PCB 背面布局" width="100%"></td>
+    <td><img src="https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/pcb-top.png" alt="PCB 正面布局" width="100%"></td>
+    <td><img src="https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/pcb-bottom.png" alt="PCB 背面布局" width="100%"></td>
   </tr>
 </table>
 
 ### 装配
 
-<img src="assets/exploded.jpg" alt="装配爆炸图" width="420">
+<img src="https://github.com/zyf722/ti-link/raw/refs/heads/main/assets/exploded.jpg" alt="装配爆炸图" width="420">
 
 上下壳按原尺寸打印。将两颗 M3 方螺母装入下壳，放入 PCB，再用两颗 M3×18 螺钉固定上壳。
 
